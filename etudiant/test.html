@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Étudiant</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <div class="max-w-6xl mx-auto p-6">
+
+    <!-- 🔹 US24 : Profil -->
+    <div class="bg-white p-6 rounded-2xl shadow mb-6">
+      <h2 class="text-xl font-bold mb-4">🎓 Mon Profil Académique</h2>
+      <p><strong>Nom :</strong> Amine</p>
+      <p><strong>Email :</strong> amine@email.com</p>
+      <p><strong>Classe :</strong> Dev Web 101</p>
+    </div>
+
+    <!-- 🔹 US25 : Programme -->
+    <div class="bg-white p-6 rounded-2xl shadow mb-6">
+      <h2 class="text-xl font-bold mb-4">📚 Mon Programme</h2>
+
+      <table class="w-full border">
+        <thead class="bg-gray-200">
+          <tr>
+            <th class="p-2 border">Cours</th>
+            <th class="p-2 border">Professeur</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="text-center">
+            <td class="p-2 border">HTML / CSS</td>
+            <td class="p-2 border">Mr Ali</td>
+          </tr>
+          <tr class="text-center">
+            <td class="p-2 border">JavaScript</td>
+            <td class="p-2 border">Mme Sara</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 🔹 US26 : Camarades -->
+    <div class="bg-white p-6 rounded-2xl shadow mb-6">
+      <h2 class="text-xl font-bold mb-4">👨‍🎓 Ma Promotion</h2>
+
+      <ul class="grid grid-cols-2 gap-4">
+        <li class="bg-gray-100 p-3 rounded">Youssef</li>
+        <li class="bg-gray-100 p-3 rounded">Sara</li>
+        <li class="bg-gray-100 p-3 rounded">Lina</li>
+        <li class="bg-gray-100 p-3 rounded">Omar</li>
+      </ul>
+    </div>
+
+    <!-- 🔹 US27 : Détails modules -->
+    <div class="bg-white p-6 rounded-2xl shadow">
+      <h2 class="text-xl font-bold mb-4">📖 Détails des Modules</h2>
+
+      <div class="space-y-4">
+        <div class="bg-gray-100 p-4 rounded">
+          <h3 class="font-bold">HTML / CSS</h3>
+          <p>Description : Apprendre les bases du web</p>
+          <p>Volume horaire : 40h</p>
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded">
+          <h3 class="font-bold">JavaScript</h3>
+          <p>Description : Programmation côté client</p>
+          <p>Volume horaire : 60h</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
